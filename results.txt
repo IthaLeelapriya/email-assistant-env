@@ -1,0 +1,10 @@
+Can we reschedule our meeting? | Sure, please let me know your availability. | 1.0
+Your order has been shipped | wrong_answer | -0.2
+Appointment on April 5 at 10AM | {"date": "April 5", "time": "10AM"} | 1.0
+Appointment on April 5 at 10AM | wrong_answer | -0.2
+Your order has been shipped | transactional | 1.0
+Meeting on March 10 at 5PM | {"date": "March 10", "time": "5PM"} | 1.0
+I am not satisfied with your service | wrong_answer | -0.2
+Your bank account is credited | transactional | 1.0
+Your bank account is credited | transactional | 1.0
+Meeting on March 10 at 5PM | {"date": "March 10", "time": "5PM"} | 1.0

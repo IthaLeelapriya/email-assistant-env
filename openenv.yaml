@@ -1,0 +1,3 @@
+name: email-assistant-env
+description: Advanced OpenEnv environment for email classification, extraction, and response generation with reward tracking
+version: 2.0
